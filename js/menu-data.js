@@ -32,7 +32,7 @@ const MONDAY_MESSAGE = "🍣 Понеділок — вихідний. Замов
 const MENU = [
   /* ---------- РОЛЛЫ · НОВИНКА ---------- */
   {
-    id: 51, cat: "rolls", sub: "new", price: 169412, neu: true, salePercent: 15, img: "img/menu/51.jpg", // ФОТО: Baked Salmon NEW (цена со скидкой −15% = 144 000₫)
+    id: 51, cat: "rolls", sub: "new", price: 170000, neu: true, salePercent: 15, img: "img/menu/51.jpg", // ФОТО: Baked Salmon NEW (со скидкой −15% = 144 500₫)
     name: { ua: "Запечений з лососем NEW", ru: "Запечённый с лососем NEW", en: "Baked Salmon NEW", vn: "Cuộn nướng cá hồi NEW" },
     desc: {
       ua: "Лосось, авокадо, крем-сир Філадельфія, сирний мікс (майонез + сир моцарела)",

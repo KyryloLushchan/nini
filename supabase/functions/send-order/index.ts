@@ -63,7 +63,7 @@ const MENU: Record<string, Dish> = {
   "44":{"p":159000,"c":"rolls","n":{"ua":"Teriyaki Eggplant roll VEGAN","ru":"Teriyaki Eggplant roll VEGAN","en":"Teriyaki Eggplant roll VEGAN","vn":"Teriyaki Eggplant roll VEGAN"}},
   "45":{"p":210000,"c":"rolls","n":{"ua":"Філадельфія з вугром та авокадо","ru":"Филадельфия с угрём и авокадо","en":"Philadelphia Eel & Avocado","vn":"Philadelphia lươn & bơ"}},
   "46":{"p":525000,"c":"rolls","n":{"ua":"Сет Філадельфія","ru":"Сет Филадельфия","en":"Philadelphia Set","vn":"Set Philadelphia"}},
-  "51":{"p":169412,"c":"rolls","salePercent":15,"n":{"ua":"Запечений з лососем NEW","ru":"Запечённый с лососем NEW","en":"Baked Salmon NEW","vn":"Cuộn nướng cá hồi NEW"}},
+  "51":{"p":170000,"c":"rolls","salePercent":15,"n":{"ua":"Запечений з лососем NEW","ru":"Запечённый с лососем NEW","en":"Baked Salmon NEW","vn":"Cuộn nướng cá hồi NEW"}},
   "50":{"p":230000,"c":"rolls","n":{"ua":"Запечений з крабом","ru":"Запечённый с крабом","en":"Baked Crab","vn":"Cuộn nướng cua"}},
   "47":{"p":207000,"c":"rolls","n":{"ua":"Філадельфія мікс","ru":"Филадельфия микс","en":"Philadelphia Mix","vn":"Philadelphia Mix"}},
   "48":{"p":225000,"c":"rolls","n":{"ua":"Філадельфія з креветкою","ru":"Филадельфия с креветкой","en":"Philadelphia Shrimp","vn":"Philadelphia tôm"}},
