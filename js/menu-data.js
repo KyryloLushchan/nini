@@ -32,6 +32,16 @@ const MONDAY_MESSAGE = "🍣 Понеділок — вихідний. Замов
 const MENU = [
   /* ---------- РОЛЛЫ · НОВИНКА ---------- */
   {
+    id: 52, cat: "rolls", sub: "new", price: 199000, neu: true, salePercent: 15, img: "img/menu/52.jpg", // ФОТО: Salmon roll (199 000₫ без скидки, со скидкой −15% = 169 150₫)
+    name: { ua: "Рол з лососем", ru: "Ролл с лососем", en: "Salmon roll", vn: "Cuộn cá hồi" },
+    desc: {
+      ua: "Лосось, крем-сир, авокадо, огірок, ікра ебіко, айсберг, майонез",
+      ru: "Лосось, крем-сыр, авокадо, огурец, икра эбико, айсберг, майонез",
+      en: "Salmon, cream cheese, avocado, cucumber, ebiko caviar, iceberg lettuce, mayonnaise",
+      vn: "Cá hồi, phô mai kem, bơ, dưa leo, trứng cá ebiko, xà lách iceberg, mayonnaise"
+    }
+  },
+  {
     id: 51, cat: "rolls", sub: "new", price: 170000, neu: true, salePercent: 15, img: "img/menu/51.jpg", // ФОТО: Baked Salmon NEW (со скидкой −15% = 144 500₫)
     name: { ua: "Запечений з лососем NEW", ru: "Запечённый с лососем NEW", en: "Baked Salmon NEW", vn: "Cuộn nướng cá hồi NEW" },
     desc: {
