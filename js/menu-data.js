@@ -32,6 +32,16 @@ const MONDAY_MESSAGE = "🍣 Понеділок — вихідний. Замов
 const MENU = [
   /* ---------- РОЛЛЫ · НОВИНКА ---------- */
   {
+    id: 53, cat: "rolls", sub: "new", price: 162000, neu: true, img: "img/menu/53.jpg", // ФОТО: Canada roll (162 000₫ до скидки; общая скидка −15% = 137 700₫)
+    name: { ua: "Канада рол", ru: "Канада ролл", en: "Canada roll", vn: "Cuộn Canada" },
+    desc: {
+      ua: "Вугор, лосось, крем-сир Філадельфія, огірок, теріякі",
+      ru: "Угорь, лосось, крем-сыр Филадельфия, огурец, терияки",
+      en: "Eel, salmon, Philadelphia cream cheese, cucumber, teriyaki",
+      vn: "Lươn, cá hồi, phô mai Philadelphia, dưa leo, sốt teriyaki"
+    }
+  },
+  {
     id: 52, cat: "rolls", sub: "new", price: 199000, neu: true, salePercent: 15, img: "img/menu/52.jpg", // ФОТО: Salmon roll (199 000₫ без скидки, со скидкой −15% = 169 150₫)
     name: { ua: "Рол з лососем", ru: "Ролл с лососем", en: "Salmon roll", vn: "Cuộn cá hồi" },
     desc: {
