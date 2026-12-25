@@ -112,7 +112,7 @@ const MENU = [
     }
   },
   {
-    id: 45, cat: "rolls", sub: "new", price: 210000, neu: true, img: "img/menu/45.jpg", // ФОТО: Філадельфія з вугром та авокадо
+    id: 45, cat: "rolls", sub: "new", price: 185000, neu: true, img: "img/menu/45.jpg", // ФОТО: Філадельфія з вугром та авокадо
     name: { ua: "Філадельфія з вугром та авокадо", ru: "Филадельфия с угрём и авокадо", en: "Philadelphia Eel & Avocado", vn: "Philadelphia lươn & bơ" },
     desc: {
       ua: "Вугор, тобіко, крем-сир Філадельфія, авокадо, теріякі",

@@ -61,7 +61,7 @@ const MENU: Record<string, Dish> = {
   "38":{"p":189000,"c":"rolls","n":{"ua":"Spicy Tokyo roll","ru":"Spicy Tokyo roll","en":"Spicy Tokyo roll","vn":"Spicy Tokyo roll"}},
   "43":{"p":147500,"c":"rolls","n":{"ua":"Yamamoto set","ru":"Yamamoto set","en":"Yamamoto set","vn":"Yamamoto set"}},
   "44":{"p":159000,"c":"rolls","n":{"ua":"Teriyaki Eggplant roll VEGAN","ru":"Teriyaki Eggplant roll VEGAN","en":"Teriyaki Eggplant roll VEGAN","vn":"Teriyaki Eggplant roll VEGAN"}},
-  "45":{"p":210000,"c":"rolls","n":{"ua":"Філадельфія з вугром та авокадо","ru":"Филадельфия с угрём и авокадо","en":"Philadelphia Eel & Avocado","vn":"Philadelphia lươn & bơ"}},
+  "45":{"p":185000,"c":"rolls","n":{"ua":"Філадельфія з вугром та авокадо","ru":"Филадельфия с угрём и авокадо","en":"Philadelphia Eel & Avocado","vn":"Philadelphia lươn & bơ"}},
   "46":{"p":525000,"c":"rolls","n":{"ua":"Сет Філадельфія","ru":"Сет Филадельфия","en":"Philadelphia Set","vn":"Set Philadelphia"}},
   "53":{"p":162000,"c":"rolls","n":{"ua":"Канада рол","ru":"Канада ролл","en":"Canada roll","vn":"Cuộn Canada"}},
   "52":{"p":199000,"c":"rolls","salePercent":15,"n":{"ua":"Рол з лососем","ru":"Ролл с лососем","en":"Salmon roll","vn":"Cuộn cá hồi"}},
