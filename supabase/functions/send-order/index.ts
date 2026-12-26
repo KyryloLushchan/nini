@@ -44,6 +44,8 @@ const MENU: Record<string, Dish> = {
   "13":{"p":219000,"c":"rolls","n":{"ua":"Золотий Дракон","ru":"Золотой Дракон","en":"Golden Dragon","vn":"Rồng vàng"}},
   "15":{"p":175000,"c":"rolls","salePercent":15,"n":{"ua":"Зелений Дракон","ru":"Зелёный Дракон","en":"Green Dragon","vn":"Rồng xanh"}},
   "20":{"p":199000,"c":"rolls","salePercent":15,"n":{"ua":"Spicy Tuna roll","ru":"Spicy Tuna roll","en":"Spicy Tuna roll","vn":"Spicy Tuna roll"}},
+  "54":{"p":98000,"c":"sushi","n":{"ua":"Сет Лосось","ru":"Сет Лосось","en":"Salmon set","vn":"Set cá hồi"}},
+  "55":{"p":98000,"c":"sushi","n":{"ua":"Сет Лосось Grill","ru":"Сет Лосось Grill","en":"Salmon set grill","vn":"Set cá hồi nướng"}},
   "23":{"p":49000,"c":"sushi","n":{"ua":"Нігірі Лосось","ru":"Нигири Лосось","en":"Nigiri Salmon","vn":"Nigiri cá hồi"}},
   "24":{"p":49000,"c":"sushi","n":{"ua":"Нігірі Тунець","ru":"Нигири Тунец","en":"Nigiri Tuna","vn":"Nigiri cá ngừ"}},
   "25":{"p":49000,"c":"sushi","n":{"ua":"Нігірі Креветка","ru":"Нигири Креветка","en":"Nigiri Shrimp","vn":"Nigiri tôm"}},
