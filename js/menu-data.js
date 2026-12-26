@@ -32,6 +32,26 @@ const MONDAY_MESSAGE = "🍣 Понеділок — вихідний. Замов
 const MENU = [
   /* ---------- РОЛЛЫ · НОВИНКА ---------- */
   {
+    id: 54, cat: "rolls", sub: "new", price: 98000, neu: true, img: "img/menu/54.jpg",   // ФОТО: Salmon set (98 000₫ до скидки; общая скидка −15% = 83 300₫)
+    name: { ua: "Сет Лосось", ru: "Сет Лосось", en: "Salmon set", vn: "Set cá hồi" },
+    desc: {
+      ua: "Рис, Лосось",
+      ru: "Рис, Лосось",
+      en: "Rice, Salmon",
+      vn: "Cơm, Cá hồi"
+    }
+  },
+  {
+    id: 55, cat: "rolls", sub: "new", price: 98000, neu: true, img: "img/menu/55.jpg",   // ФОТО: Salmon set grill (98 000₫ до скидки; общая скидка −15% = 83 300₫)
+    name: { ua: "Сет Лосось Grill", ru: "Сет Лосось Grill", en: "Salmon set grill", vn: "Set cá hồi nướng" },
+    desc: {
+      ua: "Рис, Лосось гриль",
+      ru: "Рис, Лосось гриль",
+      en: "Rice, grilled Salmon",
+      vn: "Cơm, Cá hồi nướng"
+    }
+  },
+  {
     id: 53, cat: "rolls", sub: "new", price: 162000, neu: true, img: "img/menu/53.jpg", // ФОТО: Canada roll (162 000₫ до скидки; общая скидка −15% = 137 700₫)
     name: { ua: "Канада рол", ru: "Канада ролл", en: "Canada roll", vn: "Cuộn Canada" },
     desc: {
@@ -357,26 +377,6 @@ const MENU = [
   },
 
   /* ---------- СУШИ · НІГІРІ ---------- */
-  {
-    id: 54, cat: "sushi", sub: "nigiri", price: 98000, neu: true, img: "img/menu/54.jpg",   // ФОТО: Salmon set (98 000₫ до скидки; общая скидка −15% = 83 300₫)
-    name: { ua: "Сет Лосось", ru: "Сет Лосось", en: "Salmon set", vn: "Set cá hồi" },
-    desc: {
-      ua: "Рис, Лосось",
-      ru: "Рис, Лосось",
-      en: "Rice, Salmon",
-      vn: "Cơm, Cá hồi"
-    }
-  },
-  {
-    id: 55, cat: "sushi", sub: "nigiri", price: 98000, neu: true, img: "img/menu/55.jpg",   // ФОТО: Salmon set grill (98 000₫ до скидки; общая скидка −15% = 83 300₫)
-    name: { ua: "Сет Лосось Grill", ru: "Сет Лосось Grill", en: "Salmon set grill", vn: "Set cá hồi nướng" },
-    desc: {
-      ua: "Рис, Лосось гриль",
-      ru: "Рис, Лосось гриль",
-      en: "Rice, grilled Salmon",
-      vn: "Cơm, Cá hồi nướng"
-    }
-  },
   {
     id: 23, cat: "sushi", sub: "nigiri", price: 49000,              // ФОТО: Нігірі Лосось
     name: { ua: "Нігірі Лосось", ru: "Нигири Лосось", en: "Nigiri Salmon", vn: "Nigiri cá hồi" },
